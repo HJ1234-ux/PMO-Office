@@ -16,3 +16,11 @@ Department: Project Management Office
 ## Remarks
 
 Initial project inventory created on GitHub.
+## Latest Update
+
+Project planning document created locally.
+
+Additional Resource:
+- Project_Plan.txt
+
+Updated Status: In Progress

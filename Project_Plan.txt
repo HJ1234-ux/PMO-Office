@@ -1,0 +1,16 @@
+PMO PROJECT PLAN
+
+Project Name: PMO Office
+Department: Project Management Office
+
+Objective:
+To maintain centralized project tracking
+and documentation.
+
+Activities:
+1. Maintain project inventory.
+2. Track project progress.
+3. Update project documentation.
+4. Monitor project resources.
+
+Status: In Progress
